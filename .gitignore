@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/
+release/
+.turbo/
+.env
+.env.local
+data/
+.nexus-data/
+*.log
+.DS_Store
+coverage/
+apps/desktop/src-tauri/target/
+apps/electron/release/
+apps/electron/resources/

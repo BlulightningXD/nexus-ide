@@ -1,0 +1,44 @@
+{
+  "name": "nexus-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NEXUS — Multiplayer AI-Native Software Development IDE",
+  "packageManager": "pnpm@10.0.0",
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "dev:api": "pnpm --filter @nexus/api dev",
+    "dev:realtime": "pnpm --filter @nexus/realtime dev",
+    "dev:web": "pnpm --filter @nexus/web dev",
+    "dev:local-agent": "pnpm --filter @nexus/local-agent dev",
+    "dev:desktop": "pnpm --filter @nexus/electron start",
+    "build": "turbo run build",
+    "build:win": "pnpm build && pnpm --filter @nexus/electron build:win",
+    "build:linux": "pnpm build && pnpm --filter @nexus/electron build:linux",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "db:migrate": "pnpm --filter @nexus/database migrate",
+    "db:seed": "pnpm --filter @nexus/database seed",
+    "typecheck": "turbo run typecheck",
+    "lint": "turbo run lint"
+  },
+  "devDependencies": {
+    "turbo": "^2.4.0",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5",
+    "@types/node": "^22.10.5",
+    "ws": "^8.18.0",
+    "@types/ws": "^8.5.14",
+    "yjs": "^13.6.22",
+    "y-protocols": "^1.0.6",
+    "lib0": "^0.2.104"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "electron"
+    ]
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

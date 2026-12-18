@@ -1,0 +1,10 @@
+{
+  "name": "@nexus/desktop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NEXUS Desktop IDE (Tauri 2 wrapping @nexus/web with native local execution bridge)",
+  "scripts": {
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build"
+  }
+}

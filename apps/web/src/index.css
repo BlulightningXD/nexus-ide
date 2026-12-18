@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-theme='dark'] {
+  --nx-bg: #0a0c10;
+  --nx-chrome: #101319;
+  --nx-panel: #141821;
+  --nx-elevated: #1b202c;
+  --nx-border: #232938;
+  --nx-text: #eef2f8;
+  --nx-muted: #93a0b5;
+  --nx-subtle: #647189;
+  --nx-accent: #6366f1;
+  --nx-accent-hover: #4f46e5;
+}
+
+[data-theme='light'] {
+  --nx-bg: #f6f8fb;
+  --nx-chrome: #ffffff;
+  --nx-panel: #f1f4f9;
+  --nx-elevated: #e8edf5;
+  --nx-border: #d7dee9;
+  --nx-text: #0f172a;
+  --nx-muted: #475569;
+  --nx-subtle: #64748b;
+  --nx-accent: #4f46e5;
+  --nx-accent-hover: #4338ca;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.45);
+}
+
+/* Yjs Collaborative Monaco Remote Cursors */
+.yRemoteSelection {
+  background-color: rgba(99, 102, 241, 0.28);
+  border-radius: 2px;
+}
+
+.yRemoteSelectionHead {
+  position: relative;
+  display: inline-block;
+  border-left: 2px solid #818cf8;
+  height: 100%;
+  box-sizing: border-box;
+  margin-left: -1px;
+  pointer-events: none;
+}
+
+.yRemoteSelectionHead::after {
+  position: absolute;
+  content: "";
+  left: -2px;
+  top: -15px;
+  font-size: 9.5px;
+  line-height: 13px;
+  font-weight: 600;
+  font-family: Inter, system-ui, sans-serif;
+  padding: 1px 5px;
+  border-radius: 3px 3px 3px 0;
+  background: #6366f1;
+  color: #ffffff;
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 40;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+}
